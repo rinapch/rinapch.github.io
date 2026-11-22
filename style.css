@@ -87,3 +87,21 @@ footer { display: flex; justify-content: space-between; gap: 20px; border-top: 2
   h2 { margin: 0 0 15px; padding: 5px 0; background: white; color: black; border-bottom: 1px solid black; }
   .entry { break-inside: avoid; }
 }
+
+.markdown-profile { white-space: pre-wrap; overflow-wrap: anywhere; font: 13px/1.7 'IBM Plex Mono', monospace; padding: 16px; border: 1px solid var(--ink); }
+
+.bio p a.agent-link { background: transparent; }
+.bio p a.agent-link:hover { background: var(--green); }
+body.editor-page { padding: 30px 20px; background: #e9eae4; }
+.editor-page .editor { width: min(100%, 1000px); margin: 0 auto; border: 1px solid #373a35; background: #f6f6f0; box-shadow: 5px 5px 0 #20211f; }
+.editor-toolbar, .editor-status { display: flex; align-items: center; gap: 20px; padding: 10px 16px; font: 12px/1.5 'IBM Plex Mono', monospace; }
+.editor-toolbar { background: #20211f; color: #f6f6f0; flex-wrap: wrap; }
+.editor-toolbar a:hover { color: #20211f; }
+.editor-tab { padding: 5px 12px; background: #f6f6f0; color: #20211f; }
+.editor-toolbar a:last-child { margin-left: auto; }
+.editor-content { display: flex; overflow-x: auto; }
+.editor-page .markdown-profile, .editor-lines { margin: 0; padding: 20px 16px; border: 0; font: 13px/1.7 'IBM Plex Mono', monospace; white-space: pre; }
+.editor-page .markdown-profile { flex: 1; overflow-wrap: normal; }
+.editor-lines { text-align: right; color: #878b82; background: #eeefe9; user-select: none; border-right: 1px solid #d5d7ce; }
+.editor-status { justify-content: flex-end; background: #20211f; color: #f6f6f0; }
+@media (max-width: 650px) { body.editor-page { padding: 12px; } .editor-toolbar { gap: 10px; } }
