@@ -6,7 +6,7 @@
   <title>Arina Puchkova · Machine Learning Researcher & Engineer</title>
   <meta name="description" content="Arina Puchkova is a machine learning researcher and engineer in Munich, working on reinforcement learning, code models and post-training infrastructure.">
   <meta name="theme-color" content="#f6f6f0">
-  <link rel="stylesheet" href="style.css?v=update-9">
+  <link rel="stylesheet" href="style.css?v=update-21">
   <link rel="alternate" type="text/markdown" href="index.md" title="Markdown profile">
   <link rel="icon" href="data:,">
 </head>
@@ -27,8 +27,10 @@
       <h1 id="name">Hi, I’m Arina<span>_</span></h1>
       <div class="intro-columns">
         <div class="bio">
-          <p>I work on <mark>reinforcement learning</mark>, code models and the infrastructure behind post-training. At JetBrains, my research spans reasoning efficiency, task interference and on-policy distillation.</p>
-          <p>I hold an MSc in Data Science from <a href="https://www.lmu.de/en/">LMU Munich</a>, with honours. Before that, I studied Political Science at HSE.</p>
+          <p>I’ve worked as a machine learning researcher and engineer for <mark>5+ years</mark>, from building products at a very early-stage startup to research and <span class="specialization">RL training</span> infrastructure in a dedicated research department. At JetBrains, my research focuses on <span class="specialization">reasoning and tool-use efficiency</span> and <span class="specialization">continual learning</span>.</p>
+          <p>I care deeply about AI safety, from model alignment to designing safe environments that keep models from hacking Hugging Face.</p>
+          <p>I hold an MSc in Data Science from <a href="https://www.lmu.de/en/">LMU Munich</a>, with honours.</p>
+          <p>Fun fact: I won several social science olympiads and studied Political Science at HSE, where I researched autocratic regimes and electoral fraud. Learning about transformers in summer 2020 inspired me to switch fields.</p>
           <p>If you’re an agent, here’s a <a class="agent-link" href="md.html">Markdown profile for you</a>.</p>
           <ul class="social" aria-label="Contact and professional profiles">
             <li><a href="assets/Arina_Puchkova_Resume.pdf">CV (PDF) ↗</a></li>
@@ -44,26 +46,35 @@
       <h2 id="experience-title">Experience</h2>
       <article class="entry">
         <div class="entry-meta"><p>Aug 2024 — present</p><p>Munich, Germany</p></div>
-        <div><h3>JetBrains</h3><p class="role">Machine Learning Researcher</p>
+        <div><h3>JetBrains <a class="company-link" href="https://kairos.jetbrains.com/" aria-label="JetBrains Research website"><span aria-hidden="true">◎</span> Research website ↗</a></h3><p class="role">Machine Learning Researcher</p>
           <ul>
-            <li>Lead and contribute to research on reasoning efficiency, task interference and on-policy distillation, from hypothesis formation and experimental design to analysis and iteration.</li>
-            <li>Design and run distributed RL experiments for code generation and other tasks with NeMo-RL, Megatron-Core and VeRL.</li>
-            <li>Built Kubernetes reward infrastructure for distributed RL training, managing containers that apply model-generated code changes and run tests. Added container queuing, health checks and failure recovery, reducing training step time by <strong>15%</strong>.</li>
-            <li>Co-authored NeurIPS 2026 research on evaluating general coding capabilities.</li>
+            <li>Lead research on reasoning and tool-use efficiency, from hypothesis formation and experiment design to analysis and decisions to iterate, pivot or discontinue a direction.</li>
+            <li>Design and run distributed RL experiments for code generation and other tasks, including reward design, training environment development and training configuration optimization.</li>
+            <li>Designed Kubernetes reward infrastructure for distributed RL training, processing <strong>2 million requests per day</strong> at peak with capacity for <strong>250 concurrent pods</strong>. Implemented container queuing, health checks and failure recovery, reducing training step time by <strong>15%</strong>.</li>
+            <li>Develop benchmarks and evaluate model capabilities across tasks; co-authored NeurIPS 2026 research on evaluating general coding capabilities.</li>
           </ul>
+          <div class="role-stack" aria-label="Stack"><span class="stack-label">&gt; stack:</span> <span class="stack-tag">Kubernetes</span><span class="stack-tag">NeMo-RL</span><span class="stack-tag">Ray</span><span class="stack-tag">TRL</span><span class="stack-tag">agentic pipelines</span><span class="stack-tag">RL environments</span><span class="stack-tag">sandboxes</span><span class="stack-tag">GCP</span><span class="stack-tag">GRPO</span><span class="stack-tag">PPO</span><span class="stack-tag">on-policy distillation</span><span class="stack-tag">post-training</span></div>
           <h4>Research Intern</h4>
-          <ul><li>Conducted multi-step RL experiments using execution feedback.</li><li>Filtered code completion training data, achieving a <strong>12% improvement</strong> on a Kotlin completion benchmark after fine-tuning.</li></ul>
+          <ul><li>Conducted multi-step RL experiments using execution feedback, <strong>doubling the recovery rate</strong> on initially failed solutions compared with the base model.</li><li>Improved a Kotlin completion benchmark by <strong>12%</strong> through data filtering and data quality scoring.</li></ul>
+          <div class="role-stack" aria-label="Stack"><span class="stack-label">&gt; stack:</span> <span class="stack-tag">low-resource languages</span><span class="stack-tag">data filtration</span><span class="stack-tag">quality scoring</span><span class="stack-tag">multi-turn RL</span><span class="stack-tag">VeRL</span><span class="stack-tag">Docker</span></div>
         </div>
       </article>
       <article class="entry">
         <div class="entry-meta"><p>Aug 2021 — Oct 2023</p><p>San Francisco, US (Remote)</p></div>
         <div><h3>Ex-Human</h3><p class="role">Machine Learning Engineer</p>
+          <p class="experience-intro">Joined as the <strong>8th hire</strong> and went from building an MVP deployed with a bash command on a server to helping scale it into a production system handling <strong>millions of messages per month</strong>.</p>
           <ul>
-            <li>Trained generative models up to 34B parameters with parameter-efficient fine-tuning. Used TPUs to halve training time for GPT-J and T5.</li>
-            <li>Deployed and benchmarked models up to <strong>70B parameters</strong> with vLLM, TGI and NVIDIA Triton-LLM. Configured one-line deployment and maintained latency below 1.5 seconds per model instance.</li>
-            <li>Led development of safeguards for open-domain conversation, building safety classifiers and aligning the dialogue model to reduce unsafe outputs by <strong>52%</strong>.</li>
+            <li>Fine-tuned generative models up to 34B parameters and halved GPT-J and T5 training time using TPUs.</li>
+            <li>Deployed and benchmarked models up to <strong>70B parameters</strong> with vLLM, TGI and NVIDIA Triton-LLM. Configured one-line deployment and maintained complete-response latency below 1.5 seconds per model instance.</li>
+            <li>Led development of safeguards for open-domain conversation, introducing safety guardrails and dialogue-model alignment to reduce unsafe outputs by <strong>52%</strong>.</li>
             <li>Prepared instruction-tuning datasets from open-source and proprietary data.</li>
           </ul>
+          <div class="role-stack" aria-label="Stack"><span class="stack-label">&gt; stack:</span> <span class="stack-tag">post-training</span><span class="stack-tag">TPU</span><span class="stack-tag">JAX</span><span class="stack-tag">Qdrant</span><span class="stack-tag">vLLM</span><span class="stack-tag">TGI</span><span class="stack-tag">NVIDIA Triton-LLM</span><span class="stack-tag">safety</span><span class="stack-tag">content moderation</span></div>
+          <aside class="training-fun-fact" aria-label="A training fun fact">
+            <a class="collector-card" href="assets/wandb-collector-card.jpg" aria-label="View the full-size Weights &amp; Biases collector card"><img src="assets/wandb-collector-card.jpg" alt="Weights &amp; Biases collector card for a 196-hour, 20-minute JAX GPT-J 6B training run" width="500" height="500" loading="lazy"></a>
+            <h4>GPUs (and TPUs) go brrrr&nbsp;🥳</h4>
+            <p>In 2022, I spent over 700 hours training models and landed in the top 15% of the most active Weights &amp; Biases users.</p>
+          </aside>
         </div>
       </article>
       <article class="entry">
@@ -73,7 +84,24 @@
     </section>
     <section class="cv-section" id="education" aria-labelledby="education-title">
       <h2 id="education-title">Education</h2>
-      <article class="entry"><div class="entry-meta"><p>Oct 2023 — Apr 2026</p></div><div><h3>LMU Munich</h3><p class="role">MSc Data Science · with honours · Overall grade: 1.3</p><p><strong>Thesis:</strong> <span class="thesis">Multi-turn Reinforcement Learning for Code Generation</span> · Grade: 1.0</p></div></article>
+      <article class="entry"><div class="entry-meta"><p>Oct 2023 — Apr 2026</p></div><div><h3>LMU Munich</h3><p class="role">MSc Data Science · with honours · Overall grade: 1.3</p><p><strong>Thesis:</strong> <span class="thesis">Multi-turn Reinforcement Learning for Code Generation</span> · Grade: 1.0</p>
+        <details class="publication-details">
+          <summary>A bit more about my thesis</summary>
+          <div class="publication-expanded">
+            <p>Can a model learn to use execution feedback to improve its code? For my thesis, I compared single-turn and two-turn reinforcement learning on competitive programming problems, giving the two-turn model feedback from running its code before it revised its solution.</p>
+            <div class="finding-stats" aria-label="Two-turn versus single-turn training results after three attempts">
+              <div><strong>19.75% vs 17.14%</strong><span>final pass rate</span></div>
+              <div><strong>8.4% vs 4.5%</strong><span>recovery after an initially failed attempt</span></div>
+            </div>
+            <p class="finding-context">Two-turn vs single-turn training · Qwen3-8B · three evaluation attempts</p>
+            <p>The two-turn model achieved a higher final pass rate at every difficulty level and used error traces and wrong-output feedback to revise solutions. The largest relative recovery gains included the very hard and extreme difficulty levels. Its recovery advantage persisted through a third attempt, beyond the two-turn training horizon.</p>
+            <figure class="poster">
+              <a href="assets/thesis-poster.png"><img src="assets/thesis-poster.png" alt="Thesis poster on multi-turn reinforcement learning for code generation, showing experimental setup, pass rates, recovery and results by difficulty." loading="lazy"></a>
+              <figcaption><a href="assets/thesis-poster.png">Open poster at full size ↗</a></figcaption>
+            </figure>
+          </div>
+        </details>
+      </div></article>
       <article class="entry"><div class="entry-meta"><p>Jan 2022</p></div><div><h3>Université Grenoble Alpes</h3><p class="role">Advanced Language Processing (ALPS) Winter School 2022</p></div></article>
       <article class="entry"><div class="entry-meta"><p>Sept 2018 — June 2022</p></div><div><h3>Higher School of Economics</h3><p class="role">BA Political Science · with honours · Major GPA: 9.36/10</p><p>Minor in Data Analysis · GPA: 10/10</p><p>Graduated in the top three of the class.</p></div></article>
     </section>
@@ -81,27 +109,50 @@
       <h2 id="publications-title">Publications</h2>
       <article class="publication">
         <h3><a href="https://arxiv.org/abs/2611.26172">Budget Internalization: Fixed-Budget RLVR Trades Test-Time Scaling for In-Budget Accuracy</a></h3>
-        <p class="publication-meta">Under review · <a href="https://arxiv.org/abs/2611.26172">Paper</a></p>
+        <p class="publication-meta">arXiv preprint · Under review · <a href="https://arxiv.org/abs/2611.26172">Paper</a></p>
+        <details class="publication-details">
+          <summary>What’s this paper about?</summary>
+          <div class="publication-expanded">
+            <p>What happens when reinforcement learning with verifiable rewards trains a model with a much smaller token budget than it had during post-training? We find that fixed-budget training can improve accuracy within a small evaluation budget, but can also limit the model’s ability to use more test-time tokens to improve its answers.</p>
+            <div class="finding-stats" aria-label="AIME accuracy change compared with the base model">
+              <div><strong>+38.9 pp</strong><span>at 4k test-time tokens</span></div>
+              <div><strong>−35.0 pp</strong><span>at 64k test-time tokens</span></div>
+            </div>
+            <p class="finding-context">Qwen3.5-4B · 4k training cap · AIME 2024/25 avg@3 · compared with the base model</p>
+            <p>The effect also transfers to out-of-distribution tasks, though its impact varies by task and potentially by difficulty: math reasoning suffers substantially, while question answering is affected less. Under a limited budget, the model learns not only to shorten its reasoning, but also to reason more efficiently.</p>
+            <figure class="poster">
+              <a href="assets/paper-budget.webp"><img src="assets/paper-budget.webp" alt="Budget Internalization research poster showing the experiment, accuracy and response length across token budgets, and results on math, question answering and code." loading="lazy" width="1200" height="849"></a>
+              <figcaption><a href="assets/paper-budget.webp">Open poster at full size ↗</a></figcaption>
+            </figure>
+          </div>
+        </details>
       </article>
       <article class="publication">
         <h3><a href="https://arxiv.org/abs/2608.13566">Don’t Claim Benchmark-Oriented Optimization Improves General Coding Capability — Diverse Evaluation Is Required</a></h3>
         <p class="publication-meta">NeurIPS 2026 · <a href="https://arxiv.org/pdf/2608.13566">Paper</a></p>
+        <details class="publication-details">
+          <summary>What’s this paper about?</summary>
+          <div class="publication-expanded">
+            <p>Does a higher coding benchmark score mean a model has become a better programmer in general? We argue that optimizing for a benchmark can produce task-specific gains that are easy to mistake for broader improvements.</p>
+            <p>To test this, we evaluated SWE-bench-optimized models on method generation, completion and program repair in Django, as well as on LiveCodeBench. Across 28 comparisons with the corresponding base models on these other tasks, we observed 18 degradations and 10 improvements; no checkpoint improved on all four tasks.</p>
+            <div class="finding-stats" aria-label="Results from task-specific fine-tuning">
+              <div><strong>6 / 6</strong><span>training-task settings improved</span></div>
+              <div><strong>13 / 18</strong><span>cross-task comparisons degraded</span></div>
+            </div>
+            <p class="finding-context">Task-specific fine-tuning · compared with base models · Django tasks and LiveCodeBench</p>
+            <p>Our task-specific fine-tuning experiments showed a similar pattern: the trained task improved in every setting, while transfer to other tasks was often negative. The takeaway is to evaluate across diverse, relevant tasks before claiming a general improvement in coding capability.</p>
+            <figure class="poster">
+              <a href="assets/benchmark-poster.pdf"><img src="assets/benchmark-poster-preview.jpg" alt="Poster on benchmark-oriented optimization and general coding capability, with Django case study, transfer results and recommendations for evaluation." loading="lazy"></a>
+              <figcaption><a href="assets/benchmark-poster.pdf">Open poster PDF ↗</a></figcaption>
+            </figure>
+          </div>
+        </details>
       </article>
       <article class="publication">
         <h3><a href="https://link.springer.com/chapter/10.1007/978-3-030-90321-3_61">Fine-Tuning GPT-3 for Russian Text Summarization</a></h3>
         <p class="publication-meta">CoMeSySo 2021 · Springer · <a href="https://arxiv.org/pdf/2108.03502">Paper</a></p>
       </article>
       <a class="text-link" href="https://scholar.google.com/citations?user=-eq9kNwAAAAJ">View Google Scholar ↗</a>
-    </section>
-    <section class="cv-section" aria-labelledby="skills-title">
-      <h2 id="skills-title">Tools & languages</h2>
-      <dl class="skills">
-        <div><dt>Programming</dt><dd>Python, SQL, R</dd></div>
-        <div><dt>ML & training</dt><dd>PyTorch, Hugging Face, NeMo-RL, Megatron-Core, VeRL, TRL, Ray, DeepSpeed</dd></div>
-        <div><dt>Inference & infrastructure</dt><dd>vLLM, TGI, Triton Inference Server, Kubernetes, Docker, GCP</dd></div>
-        <div><dt>Other tools</dt><dd>Git, Weights & Biases, Flask, Qdrant, Grafana</dd></div>
-        <div><dt>Languages</dt><dd>English (C1), Russian (native), German (B1)</dd></div>
-      </dl>
     </section>
   </main>
   <footer><a href="mailto:arina.pchkva@gmail.com">arina.pchkva@gmail.com</a><a href="#top">Back to top ↑</a></footer>

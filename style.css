@@ -18,6 +18,7 @@ main { display: block; }
 h1 { font: 500 32px/1.05 'Pixelify Sans', monospace; margin: 0 0 16px; }
 h1 span { color: #668d30; }
 .bio p { margin: 0 0 14px; font-size: 14px; line-height: 1.7; }
+.specialization { text-decoration: underline; text-decoration-color: #e76d96; text-decoration-thickness: 3px; text-underline-offset: 4px; }
 mark { background: var(--green); padding: 0 2px; color: inherit; }
 .bio p a { background: #c9ece7; }
 .social { padding: 0; margin: 19px 0 0; list-style: none; display: flex; gap: 8px; flex-wrap: wrap; }
@@ -32,12 +33,28 @@ h2 { margin: 0 0 24px; padding: 8px 14px; font: 12px/1.5 'IBM Plex Mono', monosp
 .entry-meta { display: flex; flex-wrap: wrap; gap: 4px 15px; font: 10px/1.6 'IBM Plex Mono', monospace; color: var(--muted); margin-bottom: 7px; }
 .entry-meta p { margin: 0; }
 h3 { font: 600 23px/1.2 'Pixelify Sans', monospace; margin: 0 0 4px; }
+.company-link { display: inline-block; vertical-align: middle; font: 500 10px/1.3 'IBM Plex Mono', monospace; text-decoration: none; border: 1px solid currentColor; padding: 4px 6px; }
+.company-link span { font-size: 13px; }
 .role { font: 11px/1.5 'IBM Plex Mono', monospace; margin: 0 0 12px; }
 .entry p { margin-top: 0; margin-bottom: 7px; }
+.entry .experience-intro { margin: 14px 0; font: 12px/1.7 'IBM Plex Mono', monospace; }
 .entry ul { padding-left: 17px; margin: 12px 0 0; }
 .entry li { margin-bottom: 7px; padding-left: 1px; }
 .entry li::marker { color: #748462; }
+.entry .role-stack { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin: 13px 0 0; font: 10px/1.4 'IBM Plex Mono', monospace; color: #666b64; }
+.stack-label { margin-right: 3px; }
+.stack-tag { padding: 2px 6px; border: 1px solid #d5dad0; background: #f0f2ec; }
 h4 { margin: 19px 0 5px; font: 500 12px/1.4 'IBM Plex Mono', monospace; }
+.training-fun-fact { margin: 18px 0 0; max-width: 220px; }
+.training-fun-fact h4 { margin: 9px 0 5px; font-weight: 600; }
+.training-fun-fact p { margin: 0; font-size: 12px; line-height: 1.5; }
+.collector-card { display: block; }
+.collector-card img { display: block; width: 100%; height: auto; }
+@media (min-width: 850px) {
+  .site-header, main, footer { width: min(820px, calc(100% - 220px)); margin-left: max(0px, calc((100% - 1040px) / 2)); margin-right: auto; }
+  .entry:has(.training-fun-fact) { min-height: 320px; }
+  .training-fun-fact { position: absolute; top: 0; left: calc(100% + 24px); width: 180px; margin: 0; }
+}
 strong { font-weight: 650; }
 .thesis { font-style: italic; }
 .publication h3 { font: 600 15px/1.55 'DM Sans', sans-serif; }
@@ -45,6 +62,22 @@ strong { font-weight: 650; }
 .publication h3 a { text-decoration-color: #8b9d87; }
 .publication-meta { color: var(--muted); font: 11px/1.6 'IBM Plex Mono', monospace; margin: 5px 0 0; }
 .publication-meta a { color: var(--ink); }
+.publication-details { margin-top: 9px; }
+.publication-details summary { width: fit-content; cursor: pointer; padding: 6px 10px; border: 1px solid var(--ink); background: var(--cyan); font: 600 11px/1.6 'IBM Plex Mono', monospace; box-shadow: 3px 3px 0 var(--ink); }
+.publication-details summary:hover { background: var(--green); }
+.publication-details[open] summary { box-shadow: 1px 1px 0 var(--ink); }
+.publication-details summary:focus-visible { outline: 3px solid var(--pink); outline-offset: 4px; }
+.publication-expanded { margin-top: 14px; padding: 1px 0 0 16px; border-left: 3px solid var(--cyan); }
+.publication-expanded p { margin: 0 0 14px; }
+.finding-stats { display: flex; flex-wrap: wrap; gap: 12px 32px; margin: 18px 0 6px; }
+.finding-stats strong, .finding-stats span { display: block; }
+.finding-stats strong { font: 600 22px/1.2 'IBM Plex Mono', monospace; }
+.finding-stats span, .finding-context, .poster figcaption { font: 10px/1.6 'IBM Plex Mono', monospace; }
+.publication-expanded .finding-context { color: var(--muted); margin-bottom: 16px; }
+.poster { margin: 18px 0 0; }
+.poster a { display: inline-block; }
+.poster img { display: block; width: 100%; height: auto; border: 1px solid #d5d7ce; }
+.poster figcaption { margin-top: 5px; }
 .text-link { display: inline-block; margin: 0 0 20px; font: 11px/1.5 'IBM Plex Mono', monospace; }
 .skills { margin: 0 0 21px; }
 .skills > div { margin-bottom: 14px; }
@@ -73,6 +106,8 @@ footer { display: flex; justify-content: space-between; gap: 20px; border-top: 2
   .mascot { width: 64px; height: 72px; bottom: 24px; }
   h1 { font-size: 29px; }
   .entry { padding-left: 12px; }
+  .training-fun-fact { float: none; width: 100%; margin: 12px 0 18px; }
+  .collector-card { width: min(140px, 100%); }
   footer { flex-wrap: wrap; }
 }
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior: auto; } }
