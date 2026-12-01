@@ -6,7 +6,7 @@ Cares deeply about AI safety, from model alignment to designing safe environment
 
 Holds an MSc in Data Science from LMU Munich, with honours.
 
-Fun fact: Won several social science olympiads and studied Political Science at HSE, researching autocratic regimes and electoral fraud before switching fields after learning about transformers in summer 2020.
+Fun fact: Won several Social Sciences olympiads and studied Political Science, researching autocratic regimes and electoral fraud before switching fields after learning about transformers in summer 2020.
 
 ## Experience
 
@@ -18,7 +18,7 @@ August 2024–present · Munich, Germany
 - Designed Kubernetes reward infrastructure for distributed RL training, processing 2 million requests per day at peak with capacity for 250 concurrent pods. Implemented container queuing, health checks and failure recovery, reducing training step time by 15%.
 - Develops benchmarks and evaluates model capabilities across tasks; co-authored NeurIPS 2026 research on evaluating general coding capabilities.
 
-**> stack:** Kubernetes, NeMo-RL, Ray, TRL, agentic pipelines, RL environments, sandboxes, GCP, GRPO, PPO, on-policy distillation, post-training
+**> stack:** Kubernetes, NeMo-RL, Ray, TRL, agentic pipelines, RL environments, sandboxes, GCP, GRPO, PPO, on-policy distillation, post-training, benchmarking, evaluation pipelines
 
 #### Research Intern
 
