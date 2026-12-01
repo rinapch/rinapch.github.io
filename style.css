@@ -140,3 +140,24 @@ body.editor-page { padding: 30px 20px; background: #e9eae4; }
 .editor-lines { text-align: right; color: #878b82; background: #eeefe9; user-select: none; border-right: 1px solid #d5d7ce; }
 .editor-status { justify-content: flex-end; background: #20211f; color: #f6f6f0; }
 @media (max-width: 650px) { body.editor-page { padding: 12px; } .editor-toolbar { gap: 10px; } }
+
+/* Color theme */
+.theme-toggle { cursor: pointer; color: inherit; background: transparent; border: 1px solid currentColor; padding: 3px 7px; font: 11px/1.5 'IBM Plex Mono', monospace; }
+.theme-toggle:hover { color: #20211f; background: var(--green); }
+.theme-toggle:focus-visible { outline: 3px solid var(--pink); outline-offset: 4px; }
+html[data-theme="dark"] { color-scheme: dark; --paper: #1c211f; --ink: #edf1e8; --muted: #b0bab0; }
+html[data-theme="dark"] body { background-image: radial-gradient(#ffffff1c .65px, transparent .65px); }
+html[data-theme="dark"] a:hover { color: #20211f; }
+html[data-theme="dark"] mark, html[data-theme="dark"] .social li:first-child a, html[data-theme="dark"] .publication-details summary { color: #20211f; }
+html[data-theme="dark"] .bio p a:not(.agent-link) { background: #355a52; }
+html[data-theme="dark"] .bio p a:not(.agent-link):hover { background: var(--green); }
+html[data-theme="dark"] h1 span { color: var(--green); }
+html[data-theme="dark"] .entry .role-stack { color: #b3bdb3; }
+html[data-theme="dark"] .stack-tag { background: #29312d; border-color: #536057; }
+html[data-theme="dark"] .mascot { mix-blend-mode: screen; filter: invert(1) hue-rotate(180deg); }
+html[data-theme="dark"] body.editor-page { background: #151a18; }
+html[data-theme="dark"] .editor-page .editor { background: var(--paper); border-color: #7d8b7f; box-shadow: 5px 5px 0 #090b0a; }
+html[data-theme="dark"] .editor-toolbar, html[data-theme="dark"] .editor-status { background: #303b34; color: #edf1e8; }
+html[data-theme="dark"] .editor-tab { background: #1c211f; color: #edf1e8; }
+html[data-theme="dark"] .editor-lines { background: #252e29; color: #a4b0a5; border-color: #49564c; }
+@media print { .theme-toggle { display: none; } html[data-theme="dark"] { --paper: #fff; --ink: #000; --muted: #555; color-scheme: light; } }
